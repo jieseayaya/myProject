@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>輔仁大學資訊管理學系－專題評分管理系統－登入</title>
+    <link rel="icon" type="image/x-icon" href="pic/fjuimcolor.jpg" />
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: url('pic/fjuimlongpic.png') no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <img src="pic/title.jpg" width="300px" alt="logo" />
+        <nav class="navigation">
+            <a href="http://www.im.fju.edu.tw/">輔仁大學資訊管理學系網站</a>
+            <button class="btnLogin-popup">Login</button>
+            <!--<button class="btnRegister-popup">Register</button>-->
+        </nav>
+    </header>
+    <div class="wrapper">
+        <span class="icon-close"><ion-icon name="close"></ion-icon></span>
+        <div class="form-box login">
+            <h2>Login</h2>
+            <form action="#">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="person"></ion-icon></span>
+                    <input type="email" required>
+                    <label>帳號</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" required>
+                    <label>密碼</label>
+                </div>
+                <div class="remember-forget">
+                    <label><input type="checkbox">記住我</label>
+                    <a href="#">忘記密碼</a>
+                </div>
+                <button type="submit" class="btn"><a href="index.html" class="btn">登入</a></button>
+            </form>
+        </div>
+    </div>
+
+    <!--<div class="wrapper2">
+        <span class="icon-close2"><ion-icon name="close"></ion-icon></span>
+        <div class="form-box register">
+            <h2>Registration</h2>
+            <form action="#">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="add-circle-outline"></ion-icon></span>
+                    <input type="text" required>
+                    <label>使用名</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="person"></ion-icon></span>
+                    <input type="email" required>
+                    <label>帳號</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" required>
+                    <label>密碼</label>
+                </div>
+                <div class="remember-forget">
+                    <label><input type="checkbox">遵守使用規則</label>
+                </div>
+                <button type="submit" class="btn"><a href="index.html" class="btn">建立</a></button>
+            </form>
+        </div>
+    </div>-->
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

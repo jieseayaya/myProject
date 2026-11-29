@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>輔仁大學資訊管理學系－專題評分管理系統－首頁</title>
+    <link rel="icon" type="image/x-icon" href="pic/fjuimcolor.jpg" />
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.1/dist/umd/popper.min.js"
+        integrity="sha384-W8fXfP3gkOKtndU4JGtKDvXbO53Wy8SZCQHczT5FMiiqmQfUpWbYdTil/SxwZgAN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js"
+        integrity="sha384-skAcpIdS7UcVUC05LJ9Dxay8AXcDYfBJqt1CJ85S/CFujBsIzCIv+l9liuYLaMQ/"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <img src="pic/title.jpg" width="300px" alt="logo" />
+        <nav class="navigation">
+            <a href="http://www.im.fju.edu.tw/">輔仁大學資訊管理學系網站</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <b>曾詰淩</b>&nbsp;&nbsp;管理員
+            <button class="btnLogin-popup" id="logout">Logout</button>
+        </nav>
+    </header>
+    <div class="flex-container">
+        <div class="wrapper2">
+            <div class="navigation2">
+                <button class="btnLogin-popup" id="home">分組</button>
+                <button class="btnLogin-popup" id="member">成員</button>
+                <button class="btnLogin-popup" id="upload">上傳</button>
+                <button class="btnLogin-popup2" id="score">評分</button>
+            </div>
+        </div>
+        <div class="wrapper3">
+            <div class="navigation3">
+                <table class="table table-striped table-bordered align-middle">
+                    <colgroup>
+                        <col style="width: 5%;">
+                        <col style="width: 25%;">
+                        <col style="width: 30%;">
+                        <col style="width: 13%;">
+                        <col style="width: 5%;">
+                        <col style="width: 10%;">
+                        <col style="width: 5%;">
+                        <col style="width: 5%;">
+                    </colgroup>
+                    <thead class="table-dark">
+                        <tr>
+                            <th>#</th>
+                            <th>專題名稱</th>
+                            <th>成員</th>
+                            <th>指導老師</th>
+                            <th>繳交情況</th>
+                            <th>分數</th>
+                            <th>檔案</th>
+                            <th>評分</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>:P-insurance（保哥一把罩）</td>
+                            <td>顏佩臻 王乙婷 葉文心 劉幼祺 游文瑄</td>
+                            <td>董惟鳳</td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin" style="color: green;"><ion-icon name="checkmark-circle-outline"></ion-icon></div>
+                                </div>
+                            </td>
+                            <td>80
+
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="附件11-第四十屆專題系統發表優秀組別.pdf" target="_blank" style="color:#444;">
+                                        <ion-icon name="reader-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="exam.html" style="color:#444;">
+                                        <ion-icon name="pricetags-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Education Zone</td>
+                            <td>林妤函 彭于芳 廖昱瑋 張瑋純 吳姳蓁</td>
+                            <td>吳濟聰</td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin" style="color: green;"><ion-icon name="checkmark-circle-outline"></ion-icon></div>
+                                </div>
+                            </td>
+                            <td>
+
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="附件11-第四十屆專題系統發表優秀組別.pdf" target="_blank" style="color:#444;">
+                                        <ion-icon name="reader-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="exam.html" style="color:#444;">
+                                        <ion-icon name="pricetags-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Popcord</td>
+                            <td>陳嫆羽 金俊延 李浿妤 黃奐禎 吳偉誠</td>
+                            <td>林青峰</td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin" style="color: green;"><ion-icon name="checkmark-circle-outline"></ion-icon></div>
+                                </div>
+                            </td>
+                            <td>
+
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="附件11-第四十屆專題系統發表優秀組別.pdf" target="_blank" style="color:#444;">
+                                        <ion-icon name="reader-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="exam.html" style="color:#444;">
+                                        <ion-icon name="pricetags-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>VAMM 免煩惱</td>
+                            <td>陳芯愉 陳采葳 黃家儀 鄭如慧 蔡旻珊</td>
+                            <td>吳濟聰</td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin" style="color: green;"><ion-icon name="checkmark-circle-outline"></ion-icon></div>
+                                </div>
+                            </td>
+                            <td>
+
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="附件11-第四十屆專題系統發表優秀組別.pdf" target="_blank" style="color:#444;">
+                                        <ion-icon name="reader-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="exam.html" style="color:#444;">
+                                        <ion-icon name="pricetags-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>行前訓練愛ing</td>
+                            <td>黃康誌 劉韋樂 江品萱 徐安辰 楊以恆</td>
+                            <td>鄭美娟</td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin" style="color: red;"><ion-icon name="close-circle-outline"></ion-icon></div>
+                                </div>
+                            </td>
+                            <td>
+
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="附件11-第四十屆專題系統發表優秀組別.pdf" target="_blank" style="color:#444;">
+                                        <ion-icon name="reader-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                            <td>
+                                <div class="edit">
+                                    <div class="editin"><a href="exam.html" style="color:#444;">
+                                        <ion-icon name="pricetags-outline"></ion-icon></a></div>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <script>
+        $(function () {
+            function receiveMessageFromIframePage(event) {
+                var height = ('receiveMessageFromIframePage', event.data.h);
+                console.log(height);//接收source.html頁面所回傳的高度值
+                $('#myIframe').height(height);//將取得的高度，變更myIframe高度
+
+            }
+            window.addEventListener("message", receiveMessageFromIframePage, false);//監聽receiveMessageFromIframePage
+        });
+
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("logout");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "login.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("home");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "index.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("member");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "member.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("upload");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "upload.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("score");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "score.html";
+        });
+    </script>
+</body>
+
+</html>

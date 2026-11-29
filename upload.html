@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>輔仁大學資訊管理學系－專題評分管理系統－首頁</title>
+    <link rel="icon" type="image/x-icon" href="pic/fjuimcolor.jpg" />
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.1/dist/umd/popper.min.js"
+        integrity="sha384-W8fXfP3gkOKtndU4JGtKDvXbO53Wy8SZCQHczT5FMiiqmQfUpWbYdTil/SxwZgAN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js"
+        integrity="sha384-skAcpIdS7UcVUC05LJ9Dxay8AXcDYfBJqt1CJ85S/CFujBsIzCIv+l9liuYLaMQ/"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <img src="pic/title.jpg" width="300px" alt="logo" />
+        <nav class="navigation">
+            <a href="http://www.im.fju.edu.tw/">輔仁大學資訊管理學系網站</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <b>曾詰淩</b>&nbsp;&nbsp;管理員
+            <button class="btnLogin-popup" id="logout">Logout</button>
+        </nav>
+    </header>
+    <div class="flex-container">
+        <div class="wrapper2">
+            <div class="navigation2">
+                <button class="btnLogin-popup" id="home">分組</button>
+                <button class="btnLogin-popup" id="member">成員</button>
+                <button class="btnLogin-popup2" id="upload">上傳</button>
+                <button class="btnLogin-popup" id="score">評分</button>
+            </div>
+        </div>
+        <div class="wrapper3">
+            <div class="navigation4">
+                <form action="upload.php" method="post" enctype="multipart/form-data">
+                    <b>選擇檔案上傳：</b><input type="file" name="fileToUpload" id="fileToUpload">
+                    <input type="submit" value="上傳檔案" name="submit" class="btnLogin-popup">
+                </form>
+            </div>
+            <div class="wrapper3">
+                <div class="text2">
+                    <p>上傳歷史</p>
+                </div>
+                <div class="ttable">
+                    <table class="table table-striped table-bordered align-middle">
+                        <colgroup>
+                            <col style="width: 25%;">
+                            <col style="width: 40%;">
+                            <col style="width: 15%;">
+                            <col style="width: 10%;">
+                            <col style="width: 10%;">
+                        </colgroup>
+                        <tbody>
+                            <tr>
+                                <td style="font-weight: 600;">歷史時間</td>
+                                <td style="font-weight: 600;">檔案名稱</td>
+                                <td style="font-weight: 600;">成績</td>
+                                <td style="font-weight: 600;">預覽</td>
+                                <td style="font-weight: 600;">下載</td>
+                            </tr>
+                            <tr>
+                                <td>2023/11/09 17:52</td>
+                                <td>附件11-第四十屆專題系統發表優秀組別.pdf</td>
+                                <td></td>
+                                <td>
+                                    <div class="edit">
+                                        <div class="editin"><a href="附件11-第四十屆專題系統發表優秀組別.pdf" target="_blank"
+                                                style="color:#444;">
+                                                <ion-icon name="eye-outline"></ion-icon></a></div>
+                                    </div>
+                                </td>
+                                <td>
+                                    <div class="edit">
+                                        <div class="editin"><a href="附件11-第四十屆專題系統發表優秀組別.pdf"  download="附件11-第四十屆專題系統發表優秀組別.pdf"
+                                                style="color:#444;">
+                                                <ion-icon name="download-outline"></ion-icon></a></div>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <script>
+        $(function () {
+            function receiveMessageFromIframePage(event) {
+                var height = ('receiveMessageFromIframePage', event.data.h);
+                console.log(height);//接收source.html頁面所回傳的高度值
+                $('#myIframe').height(height);//將取得的高度，變更myIframe高度
+
+            }
+            window.addEventListener("message", receiveMessageFromIframePage, false);//監聽receiveMessageFromIframePage
+        });
+
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("logout");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "login.html";
+        });
+
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("home");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "index.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("member");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "member.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("upload");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "upload.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("score");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "score.html";
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>輔仁大學資訊管理學系－專題評分管理系統－首頁</title>
+    <link rel="icon" type="image/x-icon" href="pic/fjuimcolor.jpg" />
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.1/dist/umd/popper.min.js"
+        integrity="sha384-W8fXfP3gkOKtndU4JGtKDvXbO53Wy8SZCQHczT5FMiiqmQfUpWbYdTil/SxwZgAN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.min.js"
+        integrity="sha384-skAcpIdS7UcVUC05LJ9Dxay8AXcDYfBJqt1CJ85S/CFujBsIzCIv+l9liuYLaMQ/"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <img src="pic/title.jpg" width="300px" alt="logo" />
+        <nav class="navigation">
+            <a href="http://www.im.fju.edu.tw/">輔仁大學資訊管理學系網站</a>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <b>曾詰淩</b>&nbsp;&nbsp;管理員
+            <button class="btnLogin-popup" id="logout">Logout</button>
+        </nav>
+    </header>
+    <div class="flex-container">
+        <div class="wrapper2">
+            <div class="navigation2">
+                <button class="btnLogin-popup" id="home">分組</button>
+                <button class="btnLogin-popup" id="member">成員</button>
+                <button class="btnLogin-popup" id="upload">上傳</button>
+                <button class="btnLogin-popup2" id="score">評分</button>
+            </div>
+        </div>
+        <div class="wrapper3">
+            <div class="text">
+                <p>組別資訊</p>
+            </div>
+            <div class="ttable">
+                <table class="table table-striped table-bordered align-middle">
+                    <colgroup>
+                        <col style="width: 30%;">
+                        <col style="width: 70%;">
+                    </colgroup>
+                    <tbody>
+                        <tr>
+                            <td style="font-weight: 600;">專題名稱</td>
+                            <td style="display: flex;justify-content: left;  padding-left: 10px;align-items: center;">
+                                :P-insurance（保哥一把罩）</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">成員</td>
+                            <td style="display: flex;justify-content: left;  padding-left: 10px;align-items: center;">
+                                顏佩臻 王乙婷 葉文心 劉幼祺 游文瑄</td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">專題老師</td>
+                            <td style="display: flex;justify-content: left;  padding-left: 10px;align-items: center;">
+                                董惟鳳</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="text">
+                <p>系統功能（50%）</p>
+            </div>
+            <div class="ttable">
+                <table class="table table-striped table-bordered align-middle">
+                    <colgroup>
+                        <col style="width: 30%;">
+                        <col style="width: 70%;">
+                    </colgroup>
+                    <tbody>
+                        <tr>
+                            <td style="font-weight: 600;">創意（10%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                            </div>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">技術（10%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">實用（10%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">親和力（10%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">內容（10%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="text">
+                <p>簡報（30%）</p>
+            </div>
+            <div class="ttable">
+                <table class="table table-striped table-bordered align-middle">
+                    <colgroup>
+                        <col style="width: 30%;">
+                        <col style="width: 70%;">
+                    </colgroup>
+                    <tbody>
+                        <tr>
+                            <td style="font-weight: 600;">準備充分度（8%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                            </div>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">內容（8%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">表達能力與儀態（7%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">應對（7%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="text">
+                <p>書面報告（20%）</p>
+            </div>
+            <div class="ttable">
+                <table class="table table-striped table-bordered align-middle">
+                    <colgroup>
+                        <col style="width: 30%;">
+                        <col style="width: 70%;">
+                    </colgroup>
+                    <tbody>
+                        <tr>
+                            <td style="font-weight: 600;">報告書（6%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                            </div>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">使用者手冊（6%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="font-weight: 600;">程式設計者參考手冊（8%）</td>
+                            <td>
+                                <div class="input-box2" style="padding-left: 10px;">
+                                <input type="number" required>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <button type="submit" class="btn"><a href="score.html" class="btn">儲存</a></button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <script>
+        $(function () {
+            function receiveMessageFromIframePage(event) {
+                var height = ('receiveMessageFromIframePage', event.data.h);
+                console.log(height);//接收source.html頁面所回傳的高度值
+                $('#myIframe').height(height);//將取得的高度，變更myIframe高度
+
+            }
+            window.addEventListener("message", receiveMessageFromIframePage, false);//監聽receiveMessageFromIframePage
+        });
+
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("logout");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "login.html";
+        });
+
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("home");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "index.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("member");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "member.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("upload");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "upload.html";
+        });
+
+        // 在JavaScript中找到按鈕元素
+        var button = document.getElementById("score");
+
+        // 添加點擊事件監聽器
+        button.addEventListener("click", function () {
+            // 在這裡定義當按鈕被點擊時要執行的操作
+            // 這個例子中，我們將網頁導向到另一個URL
+            window.location.href = "score.html";
+        });
+    </script>
+</body>
+
+</html>

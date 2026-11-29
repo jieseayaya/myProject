@@ -1,0 +1,485 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'微軟正黑體','Times New Roman', Times, serif;
+}
+
+body{
+    justify-content: center;
+    background: #FCFCFC;
+}
+
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:5px 70px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index:999;
+}
+
+.navigation a{
+    position:relative;
+    font-size: 1.1em;
+    color:#444;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 40px;
+}
+
+.navigation a:hover{
+    color:#444;
+}
+
+.navigation a::after{
+    content:'';
+    position: absolute;
+    left:0;
+    bottom:-6px;
+    width: 100%;
+    height: 3px;
+    color:#444;
+    background: #444;
+    border-radius: 5px;
+    transform: scaleX(0);
+    transition:transform .5s;
+}
+
+.navigation a:hover::after{
+    color:#444;
+    transform: scaleX(1);
+}
+
+.navigation .btnLogin-popup{
+    width:130px;
+    height:50px;
+    background: transparent;
+    border: 2px sold #444;
+    outline: none;
+    border-radius: 6px;
+    cursor:pointer;
+    font-size: 1.1em;
+    color: #444;
+    font-weight: 500;
+    margin-left: 40px;
+    transition: .5s;
+}
+
+.navigation .btnLogin-popup:hover{
+    background: #444;
+    color:#FCFCFC;
+}
+
+.wrapper{
+    position: relative;
+    width: 400px;
+    height: 360px;
+    margin-top: 70px;
+    background: transparent ;
+    border:2px solid rgba(255,255,255,.5);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px rgba(0,0,0,.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transform: scale(0);
+    transition: transform .5s ease;
+}
+
+.wrapper.active-popup{
+    transform: scale(1);
+}
+
+.wrapper .form-box{
+    width: 100%;
+    padding:40px;
+}
+
+.wrapper .icon-close{
+    position: absolute;
+    top:0;
+    right:0;
+    width: 45px;
+    height:45px;
+    background: #FCFCFC;
+    font-size: 2em;
+    color:#444;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom-left-radius: 20px;
+    cursor: pointer;
+}
+
+.form-box h2{
+    font-size: 2em;
+    color:#FCFCFC;
+    text-align: center;
+}
+
+.input-box{
+    position:relative;
+    width: 100%;
+    height: 50px;
+    border-bottom: 2px solid #FCFCFC;
+    margin:30px 0;
+
+}
+
+.input-box label{
+    position: absolute;
+    top:50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 1em;
+    color:#FCFCFC;
+    font-weight: 500;
+    pointer-events: none;
+}
+
+.input-box input{
+    width: 100%;
+    height:100%;
+    background: transparent;
+    border:none;
+    outline: none;
+    font-size: 1em;
+    color:#FCFCFC;
+    font-weight: 600;
+    padding:0 35px 0 50px;
+}
+
+.input-box .icon{
+    position: absolute;
+    right:8px;
+    font-size: 1.2em;
+    color:#FCFCFC;
+    line-height: 57px;
+}
+
+.remember-forget{
+    font-size: .9em;
+    color:#FCFCFC;
+    font-weight: 500;
+    margin:-15px 0 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.remember-forget label input{
+    accent-color: #fcfcfc;
+    margin-right: 3px;
+}
+
+.remember-forget a{
+    color:#FCFCFC;
+    text-decoration: none;
+}
+
+.remember-forget a:hover{
+    text-decoration: underline;
+}
+
+.btn{
+    width: 100%;
+    height: 45px;
+    background: #FCFCFC;
+    border:none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    color:#444;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.btn a:hover{
+    font-weight: 600;
+    border:#444;
+}
+
+.login-register{
+    font-size: .9em;
+    color:#FCFCFC;
+    text-align: center;
+    font-weight: 500;
+    margin: 25px 0 10px;
+}
+
+
+.navigation2{
+    align-items: flex-start;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.navigation3{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+.navigation4{
+    align-items: flex-start;
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.navigation2 .btnLogin-popup{
+    width:130px;
+    height:50px;
+    background: transparent;
+    border: 2px sold #444;
+    outline: none;
+    border-radius: 6px;
+    cursor:pointer;
+    font-size: 1.1em;
+    color: #444;
+    font-weight: 500;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    transition: .5s;
+}
+
+.navigation2 .btnLogin-popup:hover{
+    background: #444;
+    color:#FCFCFC;
+}
+
+.navigation2 .btnLogin-popup2{
+    width:130px;
+    height:50px;
+    background: #444;
+    border: 2px sold #fcfcfc;
+    outline: none;
+    border-radius: 6px;
+    cursor:pointer;
+    font-size: 1.1em;
+    color: #fcfcfc;
+    font-weight: 500;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    transition: .5s;
+}
+
+.navigation2 .btnLogin-popup2:hover{
+    background: gray;
+    color:#fcfcfc;
+}
+
+.navigation4 .btnLogin-popup{
+    width:100px;
+    height:40px;
+    background: transparent;
+    border: 2px sold #444;
+    outline: none;
+    border-radius: 6px;
+    cursor:pointer;
+    font-size: .9em;
+    color: #444;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: .5s;
+}
+
+.navigation4 .btnLogin-popup:hover{
+    background: #444;
+    color:#FCFCFC;
+}
+
+.wrapper2{
+    width: 100%;
+    align-items: flex-start;
+}
+
+.wrapper3{
+    width: 100%;
+    align-items: center;
+}
+
+.flex-container{
+    display: grid;
+    grid-template-columns: 16% 83%;
+    margin-left: 60px;
+    margin-right: 60px;
+    margin-top:100px;
+}
+
+.ifame{
+    width:100%;
+    height:min-content;
+}
+
+th, td, tr{
+    text-align: center;
+    vertical-align: middle;
+    height: 50px; /* Optional: Set a fixed height for table cells */
+    border: 1px solid #ccc; /* Optional: Add borders to table cells */
+}
+
+.edit{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.editin{
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.navigation3 .btnLogin-popup{
+    width:50px;
+    height:130px;
+    background: transparent;
+    border: 2px sold #444;
+    outline: none;
+    border-radius: 6px;
+    cursor:pointer;
+    font-size: 1.1em;
+    color: #444;
+    font-weight: 500;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    transition: .5s;
+}
+
+.navigation3 .btnLogin-popup:hover{
+    background: #444;
+    color:#FCFCFC;
+}
+
+.wrapper3 .navigation{
+    display: flex;
+    justify-content: right;
+    padding-right: 10px;
+    padding-bottom: 10px;
+}
+
+.wrapper3 .text{
+    font-size: 25px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper3 .text2{
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.input-box2{
+    position:relative;
+}
+
+.input-box2 label{
+    position: absolute;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 1em;
+    color:#444;
+    font-weight: 500;
+    pointer-events: none;
+}
+
+.input-box2 input{
+    width: 100%;
+    height:100%;
+    background: transparent;
+    border:none;
+    outline: none;
+    font-size: 1em;
+    color:#444;
+    font-weight: 600;
+}
+
+.input-box2 .icon{
+    position: absolute;
+    right:8px;
+    font-size: 1.2em;
+    color:#444;
+    line-height: 57px;
+}
+
+.flex-container2{
+    display: grid;
+    grid-template-rows: 16% 83%;
+    justify-content: center;
+}
+
+.flex-container3{
+    display: grid;
+    grid-template-columns: 40% 60%;
+}
+
+.ttable{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.btn2{
+    width: 200px;
+    height: 30px;
+    background: #FCFCFC;
+    border:none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    color:#444;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.btn2:hover{
+    color:#444;
+}
+
+.navigation2 a{
+    color:#444;
+    text-decoration: none;
+}
+
+.navigation2 a:hover{
+    color:#fcfcfc;
+    text-decoration: none;
+}
+
+.navigation .btnLogin-popup2{
+    width:130px;
+    height:50px;
+    background: transparent;
+    border: 2px sold #444;
+    outline: none;
+    border-radius: 6px;
+    cursor:pointer;
+    font-size: 1.1em;
+    color: #444;
+    font-weight: 500;
+    margin-left: 40px;
+    transition: .5s;
+}
+
+.upload{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
